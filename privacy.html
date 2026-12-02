@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy · PRM</title>
+<meta name="theme-color" content="#0b0b0c">
+<link rel="icon" href="icon-192.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="wrap">
+  <nav class="nav">
+    <a class="brand" href="index.html"><img src="icon-192.png" alt="">PRM</a>
+  </nav>
+  <main class="prose">
+    <h1>Privacy policy</h1>
+    <p>Last updated: 2 December 2026</p>
+
+    <h2>The short version</h2>
+    <p>PRM counts how many posts and replies you send on X each day. It never reads, stores or sends what you write. If you link your phone and computer, only today's two numbers are shared between them.</p>
+
+    <h2>What PRM looks at</h2>
+    <ul>
+      <li><b>Browser extension:</b> on x.com only, it watches for X's own "post was created" response and checks whether it was a post or a reply. It doesn't read your timeline, messages or the text of your posts.</li>
+      <li><b>Android app:</b> with the Accessibility switch you turn on, it looks at the X app's screen to notice when the writing box closes after you send a post. Text in the box is only compared in the phone's memory to tell whether it was sent; it's never saved, logged or sent anywhere. It ignores every other app.</li>
+    </ul>
+
+    <h2>What is stored</h2>
+    <ul>
+      <li><b>On your device:</b> daily counts, your settings (box position and size, your X username for skipping replies to yourself), your sync code, and a short on-device log of why a post was or wasn't counted (no post text).</li>
+      <li><b>Online, only if you link devices:</b> today's date and two numbers (posts, replies), stored under a one-way scrambled version (SHA-256 hash) of your sync code. Rows from earlier days are deleted automatically within a few days.</li>
+    </ul>
+    <p>There are no accounts, no names, no email addresses, no ads and no analytics. The online part runs on Supabase.</p>
+
+    <h2>What is downloaded</h2>
+    <p>The apps download small settings (the words used to recognise X's Post and Reply buttons) and, on Android, information about new app versions. These downloads contain nothing about you.</p>
+
+    <h2>Your control</h2>
+    <ul>
+      <li>Uninstall the app or remove the extension to stop everything.</li>
+      <li>Keep your sync code private: anyone with it could see or add to your two daily numbers.</li>
+      <li>Switch to a new sync code at any time by using a different code in the extension and scanning again.</li>
+    </ul>
+
+    <h2>Not affiliated with X</h2>
+    <p>PRM is an independent tool and isn't affiliated with, endorsed by, or connected to X Corp.</p>
+  </main>
+</div>
+<footer><div class="wrap"><p><a href="index.html">← Back to PRM</a></p></div></footer>
+</body>
+</html>
