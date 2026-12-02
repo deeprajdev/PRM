@@ -31,7 +31,8 @@
       <li><b>On your device:</b> daily counts, your settings (box position and size, your X username for skipping replies to yourself), your sync code, and a short on-device log of why a post was or wasn't counted (no post text).</li>
       <li><b>Online, only if you link devices:</b> today's date and two numbers (posts, replies), stored under a one-way scrambled version (SHA-256 hash) of your sync code. Rows from earlier days are deleted automatically within a few days.</li>
     </ul>
-    <p>There are no accounts, no names, no email addresses, no ads and no analytics. The online part runs on Supabase.</p>
+    <p>There are no accounts, no names, no email addresses and no ads. The apps themselves contain no analytics. The online part runs on Supabase.</p>
+    <p><b>This website</b> uses Vercel Web Analytics to count page visits (for example, which pages are viewed and which country visitors come from). It doesn't use cookies and doesn't identify you.</p>
 
     <h2>What is downloaded</h2>
     <p>The apps download small settings (the words used to recognise X's Post and Reply buttons) and, on Android, information about new app versions. These downloads contain nothing about you.</p>
@@ -48,5 +49,9 @@
   </main>
 </div>
 <footer><div class="wrap"><p><a href="index.html">← Back to PRM</a></p></div></footer>
+<script>
+  window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+</script>
+<script defer src="/_vercel/insights/script.js"></script>
 </body>
 </html>
