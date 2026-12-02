@@ -3,17 +3,24 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>PRM: your daily posts and replies on X</title>
-<meta name="description" content="A tiny on-screen counter for the posts and replies you send on X each day. Same count on your phone and computer. Free, no account.">
+<title>PRM: your daily X posts and replies, always in view</title>
+<meta name="description" content="PRM shows today's count of your posts and replies right on your X screen, on your phone and your computer, updated the moment you post. Free, no account.">
 <meta name="theme-color" content="#0b0b0c">
+<meta property="og:title" content="PRM: your daily X posts and replies, always in view">
+<meta property="og:description" content="PRM puts today's post and reply count right on your X screen, updated the moment you post.">
+<meta property="og:image" content="https://useprm.vercel.app/og-image.png">
+<meta property="og:url" content="https://useprm.vercel.app/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="icon-192.png">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 <div class="wrap">
 
   <nav class="nav">
-    <a class="brand" href="#"><img src="icon-192.png" alt="">PRM</a>
+    <a class="brand" href="/"><img src="icon-192.png" alt="">PRM</a>
     <div class="nav-links">
       <a href="#download">Download</a>
       <a href="#android">Android guide</a>
@@ -22,11 +29,12 @@
     </div>
   </nav>
 
+  <main id="main">
   <header class="hero">
     <div>
       <div class="eyebrow">Free · no account · Android + Chrome</div>
-      <h1>See your <em>daily rhythm</em> on X.</h1>
-      <p class="lede">PRM puts a tiny POST and REPLY counter right on your X screen. It counts what you send today, resets at midnight, and shows the same number on your phone and your computer.</p>
+      <h1>Your daily posts and replies on X, <em>always in view</em>.</h1>
+      <p class="lede">Want to know how many posts and replies you've sent today? On X you have to dig through Premium → Analytics, two or three taps, every time. PRM is the shortcut: today's count sits right on your X screen, on your phone and your computer, and updates the moment you post.</p>
       <div class="cta">
         <a class="btn btn-yellow" href="https://uqrnbxsnjsigmhqccuit.supabase.co/storage/v1/object/public/xtracker-releases/PRM.apk" download>
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v12M6 11l6 6 6-6M5 20h14"/></svg>
@@ -55,6 +63,30 @@
       </div>
     </div>
   </header>
+
+  <section id="why">
+    <div class="eyebrow">Why PRM</div>
+    <h2>The long way vs the shortcut</h2>
+    <div class="grid-2 compare">
+      <div class="card muted">
+        <h3>On X today</h3>
+        <ol class="mini-list">
+          <li>Open Premium</li>
+          <li>Go to Analytics</li>
+          <li>Find today's posts and replies</li>
+        </ol>
+        <p class="mini-note">…and again every time you want to check.</p>
+      </div>
+      <div class="card highlight">
+        <h3>With PRM</h3>
+        <div class="tiles" aria-hidden="true">
+          <div class="tile p"><b>POST</b><span>4</span></div>
+          <div class="tile r"><b>REPLY</b><span>11</span></div>
+        </div>
+        <p>Just look. It's already on your screen, updated as you post.</p>
+      </div>
+    </div>
+  </section>
 
   <section>
     <div class="eyebrow">How it works</div>
@@ -156,13 +188,42 @@
     <details><summary>Is there an iPhone version?</summary><p>No. iPhone doesn't allow apps to show a box over other apps or notice what you do in them, so PRM can't work there.</p></details>
     <details><summary>How do I update?</summary><p>Android: PRM shows an Update card when a new version is ready. Browser: download the new ZIP, replace the folder's contents, then click reload on the extension in <code>chrome://extensions</code>.</p></details>
     <details><summary>Is this made by X?</summary><p>No. PRM is an independent tool and isn't affiliated with, endorsed by, or connected to X Corp.</p></details>
+    <p class="faq-more">Still have a question? <a href="https://github.com/deeprajdev/PRM/issues" target="_blank" rel="noopener">Ask us on GitHub</a></p>
   </section>
 
+  <section id="start" class="final">
+    <h2>Start counting today</h2>
+    <p class="sub">Free. No account. Takes about 2 minutes to set up.</p>
+    <div class="cta">
+      <a class="btn btn-yellow" href="https://uqrnbxsnjsigmhqccuit.supabase.co/storage/v1/object/public/xtracker-releases/PRM.apk" download>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v12M6 11l6 6 6-6M5 20h14"/></svg>
+        Download for Android
+      </a>
+      <a class="btn btn-mint" href="https://uqrnbxsnjsigmhqccuit.supabase.co/storage/v1/object/public/xtracker-releases/PRM-extension.zip" download>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v12M6 11l6 6 6-6M5 20h14"/></svg>
+        Download for Chrome
+      </a>
+    </div>
+  </section>
+
+</main>
 </div>
 <footer>
-  <div class="wrap">
-    <p>PRM · free · <a href="privacy.html">Privacy policy</a></p>
-    <p>PRM isn't affiliated with X Corp. "X" is a trademark of its owner.</p>
+  <div class="wrap foot">
+    <div class="foot-top">
+      <a class="brand" href="/"><img src="/icon-192.png" alt="">PRM</a>
+      <p class="tagline">Your daily X posts and replies, always in view.</p>
+    </div>
+    <nav class="foot-links" aria-label="Footer">
+      <a href="/#download">Download</a>
+      <a href="/#android">Android guide</a>
+      <a href="/#browser">Browser guide</a>
+      <a href="/#faq">FAQ</a>
+      <a href="/privacy">Privacy</a>
+      <a href="/terms">Terms</a>
+      <a href="https://github.com/deeprajdev/PRM/issues" target="_blank" rel="noopener">Contact</a>
+    </nav>
+    <p class="legal">PRM isn't affiliated with X Corp. "X" is a trademark of its owner.</p>
   </div>
 </footer>
 <script>

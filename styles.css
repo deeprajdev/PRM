@@ -5,7 +5,7 @@
   --line: #262a2f;
   --text: #e7e9ea;
   --muted: #8b98a5;
-  --faint: #5b6670;
+  --faint: #7a8793;
   --yellow: #ffd84a;
   --yellow-ink: #3a2e00;
   --mint: #6ee7b7;
@@ -138,3 +138,51 @@ footer a { color: var(--muted); }
   .grid-2, .grid-3 { grid-template-columns: 1fr; }
   .nav-links { display: none; }
 }
+
+/* accessibility */
+a:focus-visible, button:focus-visible, summary:focus-visible, .btn:focus-visible {
+  outline: 2px solid var(--yellow); outline-offset: 3px; border-radius: 6px;
+}
+.btn:focus-visible { border-radius: 999px; }
+.skip {
+  position: absolute; left: 12px; top: -60px; z-index: 100; padding: 10px 16px; border-radius: 10px;
+  background: var(--yellow); color: #141414; font-weight: 700; text-decoration: none;
+}
+.skip:focus, .skip:focus-visible { top: 12px; }
+
+/* why PRM comparison */
+.compare .card h3 { margin-top: 0; }
+.mini-list { margin: 12px 0 0; padding-left: 22px; color: var(--muted); font-size: 15px; }
+.mini-list li { margin: 6px 0; }
+.mini-note { margin: 12px 0 0; font-size: 14px; color: var(--faint); }
+.card.muted { opacity: .85; }
+.card.highlight { border-color: var(--yellow); box-shadow: 0 0 0 1px rgba(255,216,74,.25); }
+.card.highlight .tiles { margin: 16px 0; }
+.card.highlight p { color: var(--text); }
+
+/* bottom CTA */
+.final { text-align: center; }
+.final .sub { margin-left: auto; margin-right: auto; }
+.final .cta { justify-content: center; }
+
+.faq-more { margin: 18px 0 0; color: var(--muted); }
+.faq-more a { color: var(--yellow); }
+
+/* 404 */
+.nf { text-align: center; padding: 64px 0 96px; }
+.nf .code { font-size: clamp(88px, 22vw, 168px); font-weight: 800; letter-spacing: -.04em; line-height: 1; color: var(--yellow); margin: 0; }
+.nf h1 { font-size: clamp(28px, 5vw, 40px); }
+.nf p { color: var(--muted); }
+.nf .cta { justify-content: center; margin: 24px 0 18px; }
+
+/* footer */
+.foot { display: grid; gap: 18px; }
+.foot-top { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; }
+.foot-top .brand { color: var(--text); font-size: 16px; }
+.foot-top .brand img { width: 26px; height: 26px; border-radius: 7px; }
+.tagline { margin: 0; color: var(--muted); }
+.foot-links { display: flex; flex-wrap: wrap; gap: 8px 20px; }
+.foot-links a { color: var(--muted); text-decoration: none; }
+.foot-links a:hover { color: var(--text); text-decoration: underline; }
+.legal { margin: 0; }
+@media (max-width: 860px) { .compare.grid-2 { grid-template-columns: 1fr; } }

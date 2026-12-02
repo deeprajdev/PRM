@@ -5,15 +5,22 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy policy · PRM</title>
 <meta name="theme-color" content="#0b0b0c">
+<meta property="og:title" content="PRM: your daily X posts and replies, always in view">
+<meta property="og:description" content="PRM puts today's post and reply count right on your X screen, updated the moment you post.">
+<meta property="og:image" content="https://useprm.vercel.app/og-image.png">
+<meta property="og:url" content="https://useprm.vercel.app/privacy">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="icon-192.png">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 <div class="wrap">
   <nav class="nav">
-    <a class="brand" href="index.html"><img src="icon-192.png" alt="">PRM</a>
+    <a class="brand" href="/"><img src="icon-192.png" alt="">PRM</a>
   </nav>
-  <main class="prose">
+  <main id="main" class="prose">
     <h1>Privacy policy</h1>
     <p>Last updated: 2 December 2026</p>
 
@@ -44,11 +51,32 @@
       <li>Switch to a new sync code at any time by using a different code in the extension and scanning again.</li>
     </ul>
 
+    <h2>Deleting your data</h2>
+    <p>Online counts delete themselves within a few days. To remove them sooner, or for any privacy question, contact us on GitHub and include nothing but your request; we never need your sync code to delete data, because old days are removed automatically.</p>
+    <p><a href="https://github.com/deeprajdev/PRM/issues" target="_blank" rel="noopener">Contact</a></p>
+
     <h2>Not affiliated with X</h2>
     <p>PRM is an independent tool and isn't affiliated with, endorsed by, or connected to X Corp.</p>
   </main>
 </div>
-<footer><div class="wrap"><p><a href="index.html">← Back to PRM</a></p></div></footer>
+<footer>
+  <div class="wrap foot">
+    <div class="foot-top">
+      <a class="brand" href="/"><img src="/icon-192.png" alt="">PRM</a>
+      <p class="tagline">Your daily X posts and replies, always in view.</p>
+    </div>
+    <nav class="foot-links" aria-label="Footer">
+      <a href="/#download">Download</a>
+      <a href="/#android">Android guide</a>
+      <a href="/#browser">Browser guide</a>
+      <a href="/#faq">FAQ</a>
+      <a href="/privacy">Privacy</a>
+      <a href="/terms">Terms</a>
+      <a href="https://github.com/deeprajdev/PRM/issues" target="_blank" rel="noopener">Contact</a>
+    </nav>
+    <p class="legal">PRM isn't affiliated with X Corp. "X" is a trademark of its owner.</p>
+  </div>
+</footer>
 <script>
   window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
 </script>
